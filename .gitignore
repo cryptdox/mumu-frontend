@@ -8,3 +8,6 @@ dev-dist
 e2e/shots
 *.apk
 *.aab
+
+# the cluster's settings to copy into .env.local (no access code inside)
+!.env.local.example
